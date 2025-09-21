@@ -1,0 +1,247 @@
+[
+  {
+    "id": 4,
+    "country": "United Arab Emirates",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_United_Arab_Emirates.svg",
+    "universities": [
+      {
+                "id": 401,
+                "name": "Khalifa University",
+                "image": "https://upload.wikimedia.org/wikipedia/en/4/43/Khalifa_University_Logo.svg",
+                "admission_deadlines": "June 1, 2025",
+                "fee": "AED 90,000 per year",
+                "courses": ["Engineering", "Artificial Intelligence", "Medicine"],
+                "documents_required": ["Academic Transcripts", "English Proficiency", "Recommendation Letters"],
+                "visa_requirements": "Student Visa Required",
+                "scholarships": ["KU Graduate Scholarship", "UAE Government Scholarship"],
+                "details": "Khalifa University is a leading science-focused university in Abu Dhabi.",
+                "website": "https://www.ku.ac.ae/",
+                "brochure": "https://www.ku.ac.ae/brochure.pdf"
+            },
+            {
+                "id": 402,
+                "name": "American University of Sharjah",
+                "image": "https://upload.wikimedia.org/wikipedia/en/2/2c/American_University_of_Sharjah_logo.png",
+                "admission_deadlines": "May 15, 2025",
+                "fee": "AED 95,000 per year",
+                "courses": ["Architecture", "Business", "Engineering"],
+                "documents_required": ["High School Transcripts", "SAT Score", "TOEFL/IELTS"],
+                "visa_requirements": "Student Visa Required",
+                "scholarships": ["Merit Scholarships", "AUS Financial Grant"],
+                "details": "AUS is an American-style university with strong programs in business and engineering.",
+                "website": "https://www.aus.edu/",
+                "brochure": "https://www.aus.edu/brochure.pdf"
+            },
+            {
+                "id": 403,
+                "name": "University of Sharjah",
+                "image": "https://upload.wikimedia.org/wikipedia/en/8/84/University_of_Sharjah_Logo.png",
+                "admission_deadlines": "July 10, 2025",
+                "fee": "AED 85,000 per year",
+                "courses": ["Medicine", "Law", "Humanities"],
+                "documents_required": ["Academic Records", "Personal Statement", "English Test Score"],
+                "visa_requirements": "Student Visa Required",
+                "scholarships": ["Sharjah Government Scholarship"],
+                "details": "University of Sharjah offers diverse programs and is recognized for medical sciences.",
+                "website": "https://www.sharjah.ac.ae/",
+                "brochure": "https://www.sharjah.ac.ae/brochure.pdf"
+            }
+    ]
+  },
+  {
+    "id": 5,
+    "country": "Saudi Arabia",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Flag_of_Saudi_Arabia.svg",
+    "universities": [
+      {
+        "id": 501,
+        "name": "King Saud University",
+        "image": "https://upload.wikimedia.org/wikipedia/en/d/de/King_Saud_University_logo.png",
+        "admission_deadlines": "July 1, 2025",
+        "fee": "SAR 25,000 per year",
+        "courses": ["Pharmacy", "Engineering", "Computer Science"],
+        "documents_required": ["Academic Records", "Arabic/English Proficiency", "Recommendation Letters"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["KSU International Scholarships"],
+        "details": "King Saud University is the oldest university in Saudi Arabia with strong research output.",
+        "website": "https://www.aus.edu",
+        "brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 502,
+        "name": "King Abdullah University of Science and Technology (KAUST)",
+        "image": "https://upload.wikimedia.org/wikipedia/en/d/d0/King_Abdullah_University_of_Science_and_Technology_logo.svg",
+        "admission_deadlines": "April 30, 2025",
+        "fee": "Fully funded for admitted students",
+        "courses": ["Marine Science", "Engineering", "AI"],
+        "documents_required": ["Bachelor's Degree", "GRE (optional)", "Statement of Purpose"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["Full KAUST Fellowship"],
+        "details": "KAUST is a graduate-level research university with full scholarships for international students.",
+        "website": "https://www.aus.edu",
+        "brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 503,
+        "name": "Imam Mohammad Ibn Saud Islamic University",
+        "image": "https://upload.wikimedia.org/wikipedia/en/1/15/Imam_Mohammed_bin_Saud_Islamic_University_logo.png",
+        "admission_deadlines": "May 15, 2025",
+        "fee": "SAR 20,000 per year",
+        "courses": ["Islamic Studies", "Arabic Language", "Economics"],
+        "documents_required": ["Transcripts", "Language Proficiency", "Statement of Purpose"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["Islamic Studies Scholarship"],
+        "details": "This university offers traditional and modern programs with a strong Islamic focus.",
+        "website": "https://www.aus.edu",
+        "brochure": "https://example.com/aus-brochure.pdf"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "country": "Qatar",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/6/65/Flag_of_Qatar.svg",
+    "universities": [
+      {
+        "id": 601,
+        "name": "Qatar University",
+        "image": "https://upload.wikimedia.org/wikipedia/en/b/b1/Qatar_University_logo.svg",
+        "admission_deadlines": "June 30, 2025",
+        "fee": "QAR 60,000 per year",
+        "courses": ["Engineering", "Law", "Business"],
+        "documents_required": ["High School Records", "IELTS/TOEFL", "Passport Copy"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["Qatar University Scholarship"],
+        "details": "Qatar University is the country’s first and largest public university.",
+        "website": "https://www.aus.edu",
+        "brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 602,
+        "name": "Weill Cornell Medicine – Qatar",
+        "image": "https://upload.wikimedia.org/wikipedia/en/e/e1/WCM-Qatar_Logo.png",
+        "admission_deadlines": "March 15, 2025",
+        "fee": "QAR 250,000 per year",
+        "courses": ["Pre-Medical", "Medicine"],
+        "documents_required": ["SAT/ACT", "Transcripts", "MCAT"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["WCM-Q Financial Aid"],
+        "details": "A branch of Cornell University offering world-class medical education.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 603,
+        "name": "Carnegie Mellon University in Qatar",
+        "image": "https://upload.wikimedia.org/wikipedia/en/1/1e/Carnegie_Mellon_Qatar_Logo.svg",
+        "admission_deadlines": "February 1, 2025",
+        "fee": "QAR 220,000 per year",
+        "courses": ["Computer Science", "Information Systems", "Business"],
+        "documents_required": ["High School Transcripts", "Standardized Tests", "Essays"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["CMU-Q Need-Based Aid"],
+        "details": "A satellite campus of Carnegie Mellon University offering top-tier education in Qatar.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "country": "Jordan",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Flag_of_Jordan.svg",
+    "universities": [
+      {
+        "id": 701,
+        "name": "University of Jordan",
+        "image": "https://upload.wikimedia.org/wikipedia/en/b/b0/University_of_Jordan_logo.png",
+        "admission_deadlines": "August 15, 2025",
+        "fee": "JOD 3,500 per year",
+        "courses": ["Engineering", "Pharmacy", "IT"],
+        "documents_required": ["Secondary Certificate", "English Proficiency", "Passport Copy"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["UJ Merit Scholarships"],
+        "details": "The University of Jordan is the oldest and largest institution in the country.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 702,
+        "name": "German-Jordanian University",
+        "image": "https://upload.wikimedia.org/wikipedia/en/3/39/German_Jordanian_University_logo.png",
+        "admission_deadlines": "July 10, 2025",
+        "fee": "JOD 4,000 per year",
+        "courses": ["Engineering", "Computer Science", "Logistics"],
+        "documents_required": ["High School Transcripts", "Language Proficiency", "Motivation Letter"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["DAAD Scholarships", "GJU Financial Aid"],
+        "details": "GJU blends applied sciences with German educational excellence.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 703,
+        "name": "Princess Sumaya University for Technology",
+        "image": "https://upload.wikimedia.org/wikipedia/en/d/d0/Princess_Sumaya_University_for_Technology_logo.png",
+        "admission_deadlines": "July 20, 2025",
+        "fee": "JOD 4,200 per year",
+        "courses": ["Computer Engineering", "AI", "Cybersecurity"],
+        "documents_required": ["Academic Certificates", "English Proficiency", "Essay"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["PSUT Excellence Scholarship"],
+        "details": "PSUT is a top university in Jordan focused on ICT and innovation.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "country": "Egypt",
+    "flag": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Flag_of_Egypt.svg",
+    "universities": [
+      {
+        "id": 801,
+        "name": "Cairo University",
+        "image": "https://upload.wikimedia.org/wikipedia/en/e/e7/Cairo_University_logo.png",
+        "admission_deadlines": "September 1, 2025",
+        "fee": "EGP 20,000 per year",
+        "courses": ["Medicine", "Law", "Engineering"],
+        "documents_required": ["High School Certificate", "Language Test", "Passport"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["Egyptian Government Scholarship"],
+        "details": "Cairo University is a leading public university with a rich history in education.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 802,
+        "name": "The American University in Cairo",
+        "image": "https://upload.wikimedia.org/wikipedia/en/5/56/American_University_in_Cairo_Logo.png",
+        "admission_deadlines": "June 1, 2025",
+        "fee": "USD 20,000 per year",
+        "courses": ["Political Science", "Economics", "Business"],
+        "documents_required": ["Transcripts", "English Proficiency", "SAT/ACT"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["AUC Scholarships", "Need-Based Aid"],
+        "details": "AUC is an American-style private university offering liberal arts education.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      },
+      {
+        "id": 803,
+        "name": "Ain Shams University",
+        "image": "https://upload.wikimedia.org/wikipedia/en/7/72/Ain_Shams_University_Logo.png",
+        "admission_deadlines": "August 15, 2025",
+        "fee": "EGP 18,000 per year",
+        "courses": ["Pharmacy", "Engineering", "Literature"],
+        "documents_required": ["Certificate of Education", "Personal Statement", "Language Certificate"],
+        "visa_requirements": "Student Visa Required",
+        "scholarships": ["Ain Shams Excellence Awards"],
+        "details": "One of Egypt's oldest universities with a strong reputation in multiple disciplines.",
+        "website": "https://www.aus.edu",
+"brochure": "https://example.com/aus-brochure.pdf"
+      }
+    ]
+  }
+]

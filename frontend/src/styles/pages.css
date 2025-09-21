@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+.page-container .p-title {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+  text-align: center;
+  color: #333;
+}
+.about-sec1 h2{
+    color: chocolate;
+    padding:50px;
+    font-size: x-large;
+    font-weight: bolder;
+
+}

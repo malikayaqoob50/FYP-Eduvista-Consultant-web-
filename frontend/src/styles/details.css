@@ -1,0 +1,37 @@
+.country-details-container {
+  padding: 2rem;
+}
+
+.country-name {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.universities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.university-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 250px;
+  background-color: #f9f9f9;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.university-card:hover {
+  transform: translateY(-5px);
+  background-color: #f0f0f0;
+}
+
+.university-card h3 {
+  font-size: 1.2rem;
+  color: #34495e;
+}
