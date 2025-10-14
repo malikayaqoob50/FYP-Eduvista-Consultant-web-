@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ---------------- BLOG HERO SECTION ---------------- */
+.blog-hero {
+  width: 100%;
+  height: 50vh;
+  background-image: linear-gradient(rgba(172, 158, 158, 0.75), rgba(30, 23, 23, 0.75)), url('../assets/heroGlobe.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.blog-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  animation: fadeInUp 1s ease-out;
+}
+
+.blog-hero-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  animation: fadeInUp 1.2s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------- BLOG POSTS SECTION ---------------- */
+.blog-posts {
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.blog-posts h2 {
+  font-size: 2.5em;
+  text-align: center;
+  margin-bottom: 50px;
+  color: #053229;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.blog-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.blog-image {
+  height: 200px;
+  overflow: hidden;
+}
+
+.blog-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover .blog-image img {
+  transform: scale(1.05);
+}
+
+.blog-content {
+  padding: 25px;
+}
+
+.blog-content h3 {
+  font-size: 1.4em;
+  margin-bottom: 10px;
+  color: #053229;
+}
+
+.blog-date {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.blog-excerpt {
+  font-size: 1em;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.read-more {
+  display: inline-block;
+  color: #feb47b;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.read-more:hover {
+  color: #053229;
+}
+
+/* ---------------- NEWSLETTER SECTION ---------------- */
+.newsletter {
+  padding: 80px 20px;
+  background: linear-gradient(139deg, #feb47b, #053229);
+  color: white;
+  text-align: center;
+}
+
+.newsletter h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.newsletter p {
+  font-size: 1.1em;
+  margin-bottom: 30px;
+}
+
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  width: 300px;
+  outline: none;
+}
+
+.newsletter-form button {
+  background: white;
+  color: #053229;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  background: #feb47b;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------------- BLOG DETAIL CARD ---------------- */
+.blog-detail-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 40px;
+}
+
+.blog-detail-card .blog-image {
+  height: 300px;
+}
+
+.blog-detail-card .blog-content {
+  padding: 30px;
+}
+
+.blog-detail-card .blog-excerpt {
+  font-size: 1.2em;
+  color: #666;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.blog-full-content {
+  font-size: 1.1em;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  background: linear-gradient(135deg, #feb47b, #053229);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.tag-link {
+  text-decoration: none;
+}
+
+.tag-link:hover .tag {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------------- BLOG ACTIONS ---------------- */
+.blog-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.action-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+  color: #053229;
+}
+
+.action-btn i {
+  font-size: 1.1rem;
+}
+
+.like-btn {
+  background: #fff;
+  border: 2px solid #feb47b;
+  color: #feb47b;
+}
+
+.like-btn.liked {
+  background: linear-gradient(135deg, #feb47b, #053229);
+  color: white;
+  border-color: #feb47b;
+}
+
+.share-btn {
+  background: linear-gradient(135deg, #053229, #feb47b);
+  color: white;
+}
+
+.comment-btn {
+  background: #e9ecef;
+  color: #053229;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------------- COMMENTS SECTION ---------------- */
+.comments-section {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #eee;
+}
+
+.comments-section h3 {
+  font-size: 1.5em;
+  color: #053229;
+  margin-bottom: 20px;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.comment-form textarea {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  resize: vertical;
+  min-height: 100px;
+  transition: border-color 0.3s ease;
+}
+
+.comment-form textarea:focus {
+  outline: none;
+  border-color: #feb47b;
+}
+
+.comment-form button {
+  align-self: flex-start;
+  background: linear-gradient(135deg, #053229, #feb47b);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.comment-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.comment {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #feb47b;
+}
+
+.comment p {
+  margin-bottom: 10px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.comment small {
+  color: #666;
+  font-style: italic;
+}
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+@media (max-width: 768px) {
+  .blog-hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .blog-posts h2,
+  .newsletter h2 {
+    font-size: 2em;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .blog-detail-card .blog-content {
+    padding: 20px;
+  }
+
+  .blog-full-content {
+    font-size: 1em;
+  }
+}

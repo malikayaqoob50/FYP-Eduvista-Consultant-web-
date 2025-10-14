@@ -22,6 +22,8 @@ header {
   z-index: 1000;
 }
 
+
+
 /* ---------------- HERO SECTION ---------------- */
 .hero {
   width: 100%;
@@ -124,24 +126,6 @@ button {
   transform: translateY(0);
 }
 
-/* ---------------- CONTACT SECTION ---------------- */
-.contact-buttons {
-  background: linear-gradient(135deg,#25D366, #3b5998,#007BFF);
-  text-align: center;
-  padding: 60px 20px;
-}
-
-.contact-buttons .line {
-  font-size: 1.8em;
-  margin-bottom: 30px;
-}
-
-
-
-.contact-buttons button:hover {
-  transform: scale(1.05);
-  filter: brightness(1.1);
-}
 
 
 /* ---------------- CTA SECTION ---------------- */
@@ -150,26 +134,151 @@ button {
   text-align: center;
   padding: 80px 20px;
   background: linear-gradient(139deg, #feb47b,#053229);
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% { left: -100%; }
+  100% { left: 100%; }
 }
 
 .cta h2 {
   font-size: 2.2em;
   margin-bottom: 20px;
+  animation: fadeInUp 1s ease-out;
+  position: relative;
+  z-index: 1;
 }
 
 .cta p {
   font-size: 1.1em;
   margin-bottom: 30px;
+  animation: fadeInUp 1.2s ease-out;
+  position: relative;
+  z-index: 1;
 }
 
 .signup-button {
   background: linear-gradient(135deg, #feb47b, #053229);
-  padding: 12px 30px;
+  padding: 15px 35px;
   border: none;
-  border-radius: 30px;
+  border-radius: 50px;
   color: white;
   font-weight: bold;
+ 
+}
+
+.signup-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.signup-button:hover::before {
+  left: 100%;
+}
+
+.signup-button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+.contact-buttons {
+  background-image:  linear-gradient(rgba(97, 93, 93, 0.75), rgba(106, 101, 101, 0.75)),url('../assets/cta1.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 130px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-buttons .line {
+  font-size: 1.8em;
+  margin-bottom: 30px;
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.contact-buttons .button-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.whatsapp-button {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.facebook-button {
+  background: linear-gradient(135deg, #1877F2, #42A5F5);
+  box-shadow: 0 4px 15px rgba(24, 119, 242, 0.3);
+}
+
+.call-button {
+  background: linear-gradient(135deg, #FF5722, #D84315);
+  box-shadow: 0 4px 15px rgba(255, 87, 34, 0.3);
+}
+
+.contact-buttons button {
+  width: 180px;
+  padding: 15px 25px;
+  border-radius: 50px;
   font-size: 1rem;
-  cursor: pointer;
-  transition: background 0.3s ease;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-buttons button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.contact-buttons button:hover::before {
+  left: 100%;
+}
+
+.contact-buttons button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }

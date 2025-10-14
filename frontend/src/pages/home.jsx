@@ -86,29 +86,31 @@ const Home = () => {
           Take the first step towards your future. <br /> <br />
           <b>Contact us today!</b>
         </h1>
-        <a
-          href="https://wa.me/923034144824"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <button className="whatsapp-button">
-            <i className="fab fa-whatsapp"></i> WhatsApp
-          </button>
-        </a>
-        <a
-          href="https://www.facebook.com"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <button className="facebook-button">
-            <i className="fab fa-facebook"></i> Facebook
-          </button>
-        </a>
-        <a href="tel:03030000000">
-          <button className="call-button">
-            <i className="fas fa-phone"></i> Call
-          </button>
-        </a>
+        <div className="button-group">
+          <a
+            href="https://wa.me/923034144824"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <button className="whatsapp-button">
+              <i className="fab fa-whatsapp"></i> WhatsApp
+            </button>
+          </a>
+          <a
+            href="https://www.facebook.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <button className="facebook-button">
+              <i className="fab fa-facebook"></i> Facebook
+            </button>
+          </a>
+          <a href="tel:03030000000">
+            <button className="call-button">
+              <i className="fas fa-phone"></i> Call
+            </button>
+          </a>
+        </div>
       </section>
 
       <section className="cta">

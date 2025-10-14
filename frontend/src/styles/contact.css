@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* ---------------- CONTACT HERO SECTION ---------------- */
+.contact-hero {
+  width: 100%;
+  height: 50vh;
+  background-image: linear-gradient(rgba(172, 158, 158, 0.75), rgba(30, 23, 23, 0.75)), url('../assets/heroGlobe.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.contact-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  animation: fadeInUp 1s ease-out;
+}
+
+.contact-hero-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  animation: fadeInUp 1.2s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------- CONTACT INFO SECTION ---------------- */
+.contact-info {
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.contact-details h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #053229;
+}
+
+.contact-details p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.contact-item i {
+  font-size: 2rem;
+  color: #feb47b;
+  margin-right: 20px;
+  width: 50px;
+  text-align: center;
+}
+
+.contact-item h3 {
+  font-size: 1.2em;
+  margin-bottom: 5px;
+  color: #053229;
+}
+
+.contact-item p {
+  color: #666;
+}
+
+/* ---------------- CONTACT FORM ---------------- */
+.contact-form h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #053229;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #feb47b;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #053229, #feb47b);
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(135deg, #feb47b, #053229);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------------- CONTACT BUTTONS SECTION ---------------- */
+.contact-buttons {
+  background-image: linear-gradient(rgba(97, 93, 93, 0.75), rgba(106, 101, 101, 0.75)), url('../assets/cta1.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 130px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-buttons .line {
+  font-size: 1.8em;
+  margin-bottom: 30px;
+  animation: fadeInUp 1s ease-out;
+}
+
+.contact-buttons .button-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.whatsapp-button {
+  background: linear-gradient(135deg, #25D366, #128C7E);
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.facebook-button {
+  background: linear-gradient(135deg, #1877F2, #42A5F5);
+  box-shadow: 0 4px 15px rgba(24, 119, 242, 0.3);
+}
+
+.call-button {
+  background: linear-gradient(135deg, #FF5722, #D84315);
+  box-shadow: 0 4px 15px rgba(255, 87, 34, 0.3);
+}
+
+.contact-buttons button {
+  width: 180px;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-buttons button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.contact-buttons button:hover::before {
+  left: 100%;
+}
+
+.contact-buttons button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .contact-hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .contact-details h2,
+  .contact-form h2 {
+    font-size: 2em;
+  }
+
+  .contact-buttons .button-group {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-buttons button {
+    width: 200px;
+  }
+}

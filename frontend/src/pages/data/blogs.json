@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Top Scholarships for Middle East Students 2025",
+    "author": "EduVista Team",
+    "date": "October 12, 2025",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300",
+    "short_description": "Discover scholarships available for UAE, Saudi Arabia, and Qatar students to study abroad in 2025.",
+    "content": "Studying abroad can be expensive, but scholarships can make it affordable. Here are the top options for Middle East students: 1) KAUST Fellowship, 2) Chevening Scholarship, 3) Erasmus Mundus, and 4) Fulbright Program.",
+    "tags": ["Scholarship", "Middle East", "Study Abroad"]
+  },
+  {
+    "id": 2,
+    "title": "How to Apply for a Student Visa Successfully",
+    "author": "EduVista Team",
+    "date": "October 5, 2025",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b",
+    "short_description": "Step-by-step guide on how to prepare documents and apply for a student visa for top study destinations.",
+    "content": "Applying for a student visa involves gathering the right documents, filling the correct forms, and preparing for interviews. Always check official embassy websites for country-specific requirements.",
+    "tags": ["Visa", "Documents", "Tips"]
+  },
+  {
+    "id": 3,
+    "title": "Best Universities in the USA for Engineering",
+    "author": "EduVista Team",
+    "date": "September 28, 2025",
+    "image": "https://images.unsplash.com/photo-1564981797816-1043664bf78d",
+    "short_description": "Explore top-ranked engineering programs at US universities, including MIT, Stanford, and Caltech.",
+    "content": "The USA offers world-class engineering education. Key universities include MIT for innovation, Stanford for research, and Caltech for cutting-edge technology. Admission requirements typically include high GRE scores and strong recommendations.",
+    "tags": ["Universities", "Engineering", "USA"]
+  },
+  {
+    "id": 4,
+    "title": "Living Costs and Budgeting for International Students",
+    "author": "EduVista Team",
+    "date": "September 20, 2025",
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f",
+    "short_description": "Tips on managing finances, finding part-time jobs, and estimating living expenses in popular study destinations.",
+    "content": "International students should budget for accommodation, food, transportation, and entertainment. On-campus housing can save costs, and part-time jobs are allowed in many countries. Use tools like Numbeo for accurate estimates.",
+    "tags": ["Budgeting", "Living Costs", "Tips"]
+  },
+  {
+    "id": 5,
+    "title": "Preparing for TOEFL and IELTS Exams",
+    "author": "EduVista Team",
+    "date": "September 15, 2025",
+    "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173",
+    "short_description": "Essential tips and strategies to ace your English proficiency tests for university admissions.",
+    "content": "TOEFL and IELTS are crucial for non-native speakers. Practice regularly, focus on listening and speaking sections, and take mock tests. Online resources like Khan Academy and official practice books are helpful.",
+    "tags": ["Exams", "English", "Preparation"]
+  },
+  {
+    "id": 6,
+    "title": "Cultural Adaptation: Thriving in a New Country",
+    "author": "EduVista Team",
+    "date": "September 10, 2025",
+    "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
+    "short_description": "Advice on overcoming homesickness, making friends, and embracing cultural differences while studying abroad.",
+    "content": "Cultural shock is common but manageable. Join student clubs, learn local customs, and stay connected with family. Universities often provide orientation programs to help international students adjust.",
+    "tags": ["Culture", "Adaptation", "Wellness"]
+  }
+]
